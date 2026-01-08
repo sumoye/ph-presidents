@@ -1,0 +1,18 @@
+no,president,date_of_birth,place_of_birth,president_party,start_of_term,end_of_term,term_duration,vice_president,vice_president_party,era
+1,Emilio Aguinaldo,03/22/1869,"Kawit, Cavite",None,01/23/1899,4/19/1901,"2 years, 2 months, 27 days",None,None,First Republic
+2,Manuel L. Quezon,08/19/1878,"Baler, Aurora",Nacionalista,11/15/1935,8/1/1944,"8 years, 8 months, 17 days",Sergio Osmena,Nacionalista,Commonwealth
+3,Jose P. Laurel,03/09/1891,"Tanauan, Batangas",KALIBAPI,10/14/1943,8/17/1945,"1 years, 10 months, 3 days",None,None,Second Republic
+4,Sergio Osmena,09/09/1878,"Cebu City, Cebu",Nacionalista,8/1/1944,5/28/1946,"1 years, 9 months, 27 days",None,None,Commonwealth
+5,Manuel Roxas,01/01/1892,"Roxas City, Capiz",Liberal,5/28/1946,4/15/1948,"1 years, 10 months, 18 days",Elpidio Quirino,Liberal,"Commonwealth, Third Republic"
+6,Elpidio Quirino,11/16/1890,"Vigan City, Ilocos Sur",Liberal,4/17/1948,12/30/1953,"5 years, 8 months, 13 days",Fernando Lopez,Liberal,Third Republic
+7,Ramon Magsaysay,8/31/1907,"Iba, Zambales",Nacionalista,12/30/1953,3/17/1957,"3 years, 2 months, 15 days",Carlos P. Garcia,Nacionalista,Third Republic
+8,Carlos P. Garcia,11/04/1896,"Talibon, Bohol",Nacionalista,3/18/1957,12/30/1961,"4 years, 9 months, 12 days",Diosdado Macapagal,Liberal,Third Republic
+9,Diosdado Macapagal,9/28/1910,"Lubao, Pampanga",Liberal,12/30/1961,12/30/1965,4 years,Emmanuel Pelaez,"Liberal, Nacionalista",Third Republic
+10,Ferdinand Marcos,9/11/1917,"Sarrat, Ilocos Norte",Nacionalista,12/30/1965,2/25/1986,"20 years, 1 months, 26 days",Fernando Lopez,Nacionalista,"Third Republic, Martial Law, Fourth Republic"
+11,Corazon Aquino,1/25/1933,"Paniqui, Tarlac",UNIDO,2/25/1986,6/30/1992,"6 years, 4 months, 5 days",Salvador Laurel,"UNIDO, Nacionalista",Provisional Government
+12,Fidel V. Ramos,3/18/1928,"Lingayen, Pangasinan",Lakas-NUCD,6/30/1992,6/30/1998,6 years,Joseph Estrada,"NPC, LAMMP",Fifth Republic
+13,Joseph Estrada,4/19/1937,"Tondo, Manila",LAMMP,6/30/1998,1/20/2001,"2 years, 6 months, 21 days",Gloria Macapagal Arroyo,Lakas-NUCD,Fifth Republic
+14,Gloria Macapagal Arroyo,4/5/1947,"San Juan City, Metro Manila",Lakas-CMD,1/20/2001,6/30/2010,"9 years, 5 months, 10 days","Teofisto Guingona Jr., Noli de Castro","Lakas-NUCD, Independent",Fifth Republic
+15,Benigno Aquino III,2/8/1960,"Sampaloc, Manila",Liberal,6/30/2010,6/30/2016,6 years,Jejomar Binay,"PDP-Laban, UNA",Fifth Republic
+16,Rodrigo Duterte,3/28/1945,"Maasin City, Southern Leyte",PDP-Laban,6/30/2016,6/30/2022,6 years,Leni Robredo,Liberal,Fifth Republic
+17,Bongbong Marcos,9/13/1957,"Santa Mesa, Manila",PFP,6/30/2022,6/30/2028,6 years,Sara Duterte,"Lakas-CMD, HNP",Fifth Republic
